@@ -1,0 +1,45 @@
+[home]
+other = "accueil"
+
+[posts]
+other = "articles"
+
+[about]
+other = "à propos"
+
+[tags]
+other = "tags"
+
+[previous]
+other = "précédent"
+
+[next]
+other = "suivant"
+
+[back]
+other = "retour"
+
+[updated]
+other = "Mis à jour"
+
+[readingTime]
+one = "{{ .Count }} minute"
+other = "{{ .Count }} minutes"
+
+[tableOfContents]
+other = "Table des matières"
+
+[draft]
+other = "BROUILLON"
+
+[toggleNavigation]
+other = "Afficher la navigation"
+
+[pageNotFound]
+other = "Ce n'est sûrement pas ce que vous cherchez."
+
+[GoBackToHome]
+other = "Retour à l'accueil"
+
+[contentLinked]
+other = "contenu lié à"
